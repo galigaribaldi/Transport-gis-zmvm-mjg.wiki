@@ -64,6 +64,7 @@ Transport-gis-zmvm-mjg/
 | `copy_workbook_scenario.py` | Copias de escenario de los viz04 | `workbooks` |
 | `verify_routes.py` | Consistencia de rutas O-D | `verify-step-3` |
 | `check_paths.py` | Rutas de todos los `.twb` y `.qgz` | `check-paths` |
+| `wiki_descargables.py` | Página [Descargables](Descargables) y comandos `gh release` pendientes | — |
 
 ## Qué no se versiona
 

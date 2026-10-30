@@ -49,3 +49,4 @@ export-rutas-raw → export-baseline → export-mb → export-metro → export-l
 3. **QGIS.** Abrir los `.qgz` y revisar que las capas carguen.
 4. **Notebooks.** Ejecutar `analysis/notebooks/graficas_cap6.ipynb`. Verifica sus cifras de control antes de graficar.
 5. Revisar los textos de los dashboards y layouts que citan cifras, porque no se actualizan solos, y volver a exportar los PDF.
+6. **Descargables.** `python3 utils/wiki_descargables.py --comandos` imprime los `gh release upload … --clobber` de los PDF que cambiaron. Después regenera la página con `python3 utils/wiki_descargables.py --releases --out ../Transport-gis-zmvm-mjg.wiki/Descargables.md`.

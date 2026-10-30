@@ -28,6 +28,7 @@ VFTModel (indicadores)┘                                            ├─► Q
 | Regenerar los datos desde las APIs | [Flujo de datos](Flujo-de-datos) |
 | Abrir, editar o exportar un workbook | [Tableau](Tableau) |
 | Abrir, editar o exportar un mapa | [QGIS](QGIS) |
+| Descargar mapas, dashboards y gráficas | [Descargables](Descargables) |
 
 ## Reglas de oro
 

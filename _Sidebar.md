@@ -5,6 +5,7 @@
 - [Reglas de rutas](Reglas-de-rutas)
 - [Convenciones de nombres](Convenciones-de-nombres)
 - [Flujo de datos](Flujo-de-datos)
+- [Descargables](Descargables)
 
 **Herramientas**
 
